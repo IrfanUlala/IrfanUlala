@@ -75,6 +75,9 @@ I'm an Indonesian software engineer who enjoys building products from the ground
   </picture>
 </p>
 
+![GitHub Snake Light](https://raw.githubusercontent.com/IrfanUlala/IrfanUlala/output/github-contribution-grid-snake.svg)
+![GitHub Snake Dark](https://raw.githubusercontent.com/IrfanUlala/IrfanUlala/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+
 ---
 
 <p align="center">
